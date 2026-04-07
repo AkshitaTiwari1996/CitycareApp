@@ -1,0 +1,1 @@
+// A dummy next.config so we can import lucide icons lazily if needed, but not strictly required.
